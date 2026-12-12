@@ -1,0 +1,21 @@
+{
+  "name": "Study Tracker",
+  "short_name": "Study",
+  "id": "./2211.html",
+  "start_url": "./2211.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#06050d",
+  "theme_color": "#06050d",
+  "icons": [
+    {"src": "2211-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "2211-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ],
+  "shortcuts": [
+    {"name": "Add 0.25 L water", "short_name": "+0.25L", "url": "./2211.html#a=w250", "icons": [{"src": "2211-192.png", "sizes": "192x192"}]},
+    {"name": "Add 5 push-ups", "short_name": "+5 push-ups", "url": "./2211.html#a=p5", "icons": [{"src": "2211-192.png", "sizes": "192x192"}]},
+    {"name": "Start study timer", "short_name": "Timer", "url": "./2211.html#a=tstart", "icons": [{"src": "2211-192.png", "sizes": "192x192"}]},
+    {"name": "Open habits", "short_name": "Habits", "url": "./2211.html#a=hab", "icons": [{"src": "2211-192.png", "sizes": "192x192"}]}
+  ]
+}
